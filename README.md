@@ -82,7 +82,8 @@ Resolvendo Problemas e Propondo Soluções Atráves de Dados.
     align="left"
     alt="GitHub Stats"
     height="200"
-   
+    src="https://github-stats-extended.vercel.app/api?username=yarleix7&show_icons=true&theme=holi&hide=issues,contribs&include_all_commits=true&locale=pt-br"
+
   />
 
   <img
